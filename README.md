@@ -3,7 +3,7 @@
 I’m **Arad**, a Computer Science student based in Israel. I’m passionate about building scalable cloud solutions, clean C, C++ & Python applications, and exploring the intersection of AI and web development.
 
 ## These days I’m focused on:
-* ☁️ **Cloud Architecture:** AWS (Lambda, DynamoDB, API Gateway, Elastic Beanstalk)
+* ☁️ **Cloud Architecture:** AWS (Lambda, S3, DynamoDB, API Gateway, Elastic Beanstalk)
 * 💻 **Full-stack Development:** React, TypeScript, and Node.js
 * ⚙️ **System Design:** C++ & C# development
 
